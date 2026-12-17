@@ -1,0 +1,100 @@
+EVENTS:
+  TITLE: '&6&lHost an Event'
+  GAMES-TITLE: '&6&lGames'
+  HOST_DESCRIPTION:
+    NO_PERMISSION:
+      - ''
+      - ' &7You cannot host this event.'
+      - ' &7Purchase a rank upgrade in our store.'
+    WITH_PERMISSION:
+      - ''
+      - ' &7You can host this event.'
+      - ' &7Maximum slots&7: &6{slots}'
+  SUMO:
+    DISPLAYNAME: '&6&lSumo'
+    DATA: 0
+    ICON: FEATHER
+    DESCRIPTION:
+      - '{bars}'
+      - ' &7Knock your opponent'
+      - ' &7off the platform.'
+      - '{context}'
+      - '{bars}'
+    LOBBY_LOCATION: world:57.51166503604719:40.0:62.41873108750405:-88.432045:-5.3407083
+    ALLOWED_MAPS:
+      - Sumo
+      - ChinaTown
+      - Imposter
+  SPLEEF:
+    DISPLAYNAME: '&6&lSpleef'
+    DATA: 0
+    ICON: DIAMOND_SPADE
+    DESCRIPTION:
+      - '{bars}'
+      - ' &7Knock all opponents'
+      - ' &7off the platform.'
+      - '{context}'
+      - '{bars}'
+    LOBBY_LOCATION: 'null'
+    ALLOWED_MAPS: []
+  TNTRUN:
+    DISPLAYNAME: '&6&lTNTRun'
+    DATA: 0
+    ICON: TNT
+    DESCRIPTION:
+      - '{bars}'
+      - ' &7Run across the arena'
+      - ' &7and avoid falling.'
+      - '{context}'
+      - '{bars}'
+    LOBBY_LOCATION: 'null'
+    ALLOWED_MAPS: []
+  TNTTAG:
+    DISPLAYNAME: '&6&lTNTTag'
+    DATA: 0
+    ICON: NAME_TAG
+    DESCRIPTION:
+      - '{bars}'
+      - ' &7Avoid being the last'
+      - ' &7player holding the bomb.'
+      - '{context}'
+      - '{bars}'
+    MATCH-SECONDS: 60
+    LOBBY_LOCATION: 'null'
+    ALLOWED_MAPS:
+      - Village
+  GULAG:
+    DISPLAYNAME: '&6&lGulag'
+    DATA: 0
+    ICON: IRON_FENCE
+    DESCRIPTION:
+      - '{bars}'
+      - ' &7Be the last player'
+      - ' &7standing in the 1v1 arena.'
+      - '{context}'
+      - '{bars}'
+    LOBBY_LOCATION: 'null'
+    ALLOWED_MAPS: []
+  BRACKETS:
+    DISPLAYNAME: '&6&lBrackets'
+    DATA: 0
+    ICON: IRON_FENCE
+    DESCRIPTION:
+      - '{bars}'
+      - ' &7Be the last player'
+      - ' &7standing in the 1v1 arena.'
+      - '{context}'
+      - '{bars}'
+    LOBBY_LOCATION: 'null'
+    ALLOWED_MAPS: []
+EVENT_MAPS:
+  test:
+    SPECTATOR_POINT: world:2998.543387921408:104.0:7022.333349492786:179.72034:8.400661
+    TYPE: TEAM
+    SPAWN_POINT_A: world:2998.510161201635:101.0:7011.502469717104:179.20584:-0.86143947
+    SPAWN_POINT_B: world:2998.520278231182:101.0:6997.401549114055:0.7764043:-1.3752239
+DEFAULT_HOST_SLOTS: 100
+HOST_SLOTS:
+  '1':
+    PERMISSION: hypractice.ranks.gold
+    SLOTS: 100

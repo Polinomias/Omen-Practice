@@ -1,0 +1,323 @@
+COMMON_ERRORS:
+  PLAYER_NOT_FOUND: '&cA player with that name could not be found.'
+CONVERSATION:
+  SEND_MESSAGE: '&7(To &r{target_color}{target_name}&7) {msg}'
+  RECEIVE_MESSAGE: '&7(From &r{sender_color}{sender_name}&7) {msg}'
+JOIN_MESSAGES:
+  - '  '
+FFA:
+  JOIN_MESSAGE:
+    - '&7&m------------------------------------------------'
+    - '&6&lFree For All &7┃ &6{kit}'
+    - '  &7Players: &6{players}'
+    - ' '
+    - '&7&oTo leave, use /ffa leave'
+    - '&7&m------------------------------------------------'
+  REFILL_COOLDOWN: '&8[&6&lFFA&8] &fYou may not &6Refill &7for another &6&l{time}
+    second{context}&7.'
+  REFILL_COOLDOWN_EXPIRED: '&8[&6&lFFA&8] &7Your refill cooldown has now expired.'
+ARENA:
+  REACHED_MAXIMUM: '&cYou have reached the maximum build height.'
+  BUILD_OUTSIDE: '&cYou cannot build outside of the arena!'
+KIT_EDITOR:
+  START_RENAMING: '&7Now renaming &6{kit_name}, &7enter the new name now.'
+  RENAMED: '&7You have renamed your &6{previous_name} &7kit to &6{new_name}&7.'
+  NAME_TOO_LONG: '&7Your kit name cannot be more than 16 characters long.'
+PARTY:
+  HELP:
+    - '&7&m------------------------------------------------'
+    - '&6&lParty Help'
+    - '&7/party create &7- &6Create a party'
+    - '&7/party disband &7- &6Disband your party'
+    - '&7/party leave &7- &6Leave your party'
+    - '&7/party join &6<name> &7- &6Join a party'
+    - '&7/party kick &6<player> &7- &6Kick a member'
+    - '&7/party open &7- &6Make your party open'
+    - '&7/party close &7- &6Make your party closed'
+    - '&7/party chat &6<msg> &7- &6Send a chat message'
+    - '&7&m------------------------------------------------'
+  INFO:
+    - '&7&m------------------------------------------------'
+    - '&6&lParty Information'
+    - '&7Privacy: &6{status}'
+    - '&7Leader: &6{leader}'
+    - '&7Members: &6({members-size}) &7{members}'
+    - '&7&m------------------------------------------------'
+  CREATE: '&8[&6&lParty&8] &7You have created a party.'
+  DISBAND: '&8[&6&lParty&8] &7Your party has been disbanded.'
+  INVITE:
+    - '&6{leader_name} &7has sent you an invite to their party.'
+    - '%CLICKABLE%&7Click here or type &6/party join {leader_name} &7to accept.'
+  INVITE_HOVER: '&7Click here to accept.'
+  INVITE_BROADCAST: '&8[&6&lParty&8] &6{player_name} &7has been invited to your party.'
+  JOIN: '&8[&6&lParty&8] &6{player_name} &7has joined your party.'
+  LEAVE: '&8[&6&lParty&8] &6{player_name} &7has &6{context} &7your party.'
+  PRIVACY_CHANGE: '&8[&6&lParty&8] &7Your party privacy has been set to &6{new_privacy}&7.'
+  CHAT_PREFIX: '&8[&6&lParty&8] &r'
+  CONTEXT:
+    KICK: been kicked from
+    QUIT: left
+EVENT:
+  CANT_HOST: '&8[&6&lEvent&8] &7No puedes organizar ese evento.'
+  HELP:
+    - '&7&m------------------------------------------------'
+    - '&6&lAyuda de Eventos'
+    - '&7/events &7- &6Muestra los eventos que se pueden organizar'
+    - '&7/host &6<type> &7- &6Organiza un evento por nombre'
+    - '&7/event info &7- &6Muestra información del evento activo'
+    - '&7/event join &7- &6Unirse al evento'
+    - '&7/event leave &7- &6Salir del evento'
+    - '&7&m------------------------------------------------'
+TOURNAMENT:
+  HELP:
+    - '&7&m------------------------------------------------'
+    - '&6&lAyuda de Torneos'
+    - '&7/tournament join &7- &6Unirse al torneo'
+    - '&7/tournament leave &7- &6Salir del torneo'
+    - '&7/tournament status &7- &6Ver el estado del torneo'
+    - '&7/tournament start <solo|clans|teams> <kit> [8|16|32|64] &7- &6Iniciar un torneo'
+    - '&7/tournament forcestart &7- &6Iniciar el torneo ahora'
+    - '&7/tournament stop &7- &6Cancelar el torneo'
+    - '&7&m------------------------------------------------'
+  JOIN_BROADCAST:
+    - '&7███████'
+    - '&7██&4███&7██'
+    - '&7██&4█&7████  &6&l[{event_name} Event]'
+    - '&7██&4███&7██  &6{host_name} &7is hosting an event!'
+    - '&7██&4█&7████  &6&lClick to join!'
+    - '&7██&4███&7██'
+    - '&7███████'
+  JOIN_HOVER: '&7Click to join,'
+  PLAYER_JOIN: '&8[&6&lEvent&8] &6{player_name} &7has joined the event. &7&o({size}/{maximum})'
+  PLAYER_LEAVE: '&8[&6&lEvent&8] &6{player_name} &7has left the event. &7&o({remaining}/{maximum})'
+  PLAYER_VOTE: '&8[&6&lEvent&8] &6{player_name} &7has voted for the &6{map_name} &7map.
+    &7&o({votes} votes)'
+  ROUND_START: '&8[&6&lEvent&8] &6{participant_a} &7vs &e{participant_b}'
+  ROUND_START_TIMER: '&8[&6&lEvent&8] &6Round {round} &7will start in &e{time} &7{context}.'
+  ROUND_ELIMINATION: '&8[&6&lEvent&8] &6{loser_name} &e{context} &7eliminated.'
+  ROUND_OPPONENT: '&8[&6&lEvent&8] &6Your Opponent&7{context}: &7{name}'
+  STARTED:
+    - '&8[&6&lEvent&8] &6{event_name} &7has started. &7&o({size}/{maximum})'
+  FINISHED:
+    - '&7███████'
+    - '&7██&4███&7██'
+    - '&7██&4█&7████  &6&l[{event_name} Event]'
+    - '&7██&4███&7██  &6{winner} &7{context} won the event!'
+    - '&7██&4█&7████  &6&lGood game!'
+    - '&7██&4███&7██'
+    - '&7███████'
+  MATCH_REMAINING: '&8[&6&lEvent&8] &7There are &6{seconds} second{context} &7left
+    to finish this round!'
+  MATCH_ITS_THE_BOMB: '&8[&6&lEvent&8] &6{player} &7has the bomb'
+DUEL:
+  SENT: '&8[&6&lDuel&8] &7You sent a &6{kit_name} &7duel request to &6{target_name}
+    &7on arena &c{arena_name}&7.'
+  SENT_PARTY: '&8[&6&lDuel&8] &7Your party sent a &c{kit_name} &7duel request to &c{target_name}''s
+    party &c(&c{party_size}&4) &7on arena &c{arena_name}&7.'
+  RECEIVED:
+    - '&8&m--------------------'
+    - '&6&lDuel Request'
+    - ' &7● From: &6{sender_name}'
+    - ' &7● Kit: &6{kit_name}'
+    - ' &7● Map: &6{arena_name}'
+    - '%CLICKABLE%'
+    - '&8&m--------------------'
+  RECEIVED_PARTY:
+    - '&8&m--------------------'
+    - '&6&lParty Duel Request'
+    - ' &7● From: &6{sender_name}'
+    - ' &7● Size: &6{party_size}'
+    - ' &7● Kit: &6{kit_name}'
+    - ' &7● Map: &6{arena_name}'
+    - '%CLICKABLE%'
+    - '&8&m--------------------'
+  RECEIVED_HOVER: '&8[&6&lDuel&8] &7Click to accept this duel request.'
+  RECEIVED_CLICKABLE: '&6&l[CLICK TO ACCEPT]'
+  SENDER_EXPIRE: '&8[&6&lDuel&8] &7Your &c{kit} &7duel request to &c{target} &7has
+    expired!'
+  TARGET_EXPIRE: '&8[&6&lDuel&8] &7The &c{kit} &7duel request sent by &c{sender} &7has
+    expired!'
+  HAS_EXPIRED: '&8[&6&lDuel&8] &7That duel request has expired!'
+  PLAYER_NOT_FOUND: '&8[&6&lDuel&8] &7A player with that name could not be found.'
+  CANNOT_DUEL_YOURSELF: '&8[&6&lDuel&8] &7You cannot duel yourself.'
+  CANNOT_DUEL_RIGHT_NOW: '&8[&6&lDuel&8] &7You cannot duel right now.'
+  IS_BUSY: '&8[&6&lDuel&8] &c{player} &7is busy.'
+  IF_PARTY: '&8[&6&lDuel&8] &7You cannot duel whilst in a party.'
+  IF_TARGET_IN_PARTY: '&8[&6&lDuel&8] &7That player is in a party and cannot duel
+    right now.'
+  DONT_RECEIVE_DUELS: '&8[&6&lDuel&8] &7That player is not accepting duel requests
+    at the moment.'
+  ALREADY_SENT: '&8[&6&lDuel&8] &7You already sent that player a duel request.'
+  CANNOT_SEND_PARTY_DUEL: '&8[&6&lDuel&8] &7You cannot send a party duel request to
+    a player that is not in a party.'
+  NO_PLAYER_PARTY: '&8[&6&lDuel&8] &7You cannot send a duel request to a player in
+    a party.'
+  REQUEST_EQUALS_PARTY: '&8[&6&lDuel&8] &7You cannot duel your own party.'
+  NO_PLAYERS_ON_LOBBY_PARTY: '&8[&6&lDuel&8] &7All player of the party have to be
+    in spawn for you to start another event'
+  NOT_HAVE_PARTY: '&8[&6&lDuel&8] &7You do not have a party to duel with.'
+  OTHER_NOT_HAVE_PARTY: '&8[&6&lDuel&8] &7That player does not have a party to duel
+    with.'
+  NO_ARENAS_AVAILABLE: '&8[&6&lDuel&8] &7Tried to start a match but there are no available
+    arenas.'
+  DONT_HAVE_DUEL_REQUEST_PLAYER: '&8[&6&lDuel&8] &7You do not have a duel request
+    from that player.'
+QUEUE:
+  JOIN_UNRANKED:
+    - '&7&m------------------------------------------------'
+    - '&6&l{kit_name} &7(Unranked)'
+    - '  &7Ping Range: &6{pingrange}'
+    - ' '
+    - '&7Searching for match...'
+    - '&7&m------------------------------------------------'
+  LEAVE_UNRANKED:
+    - '&7&m------------------------------------------------'
+    - '&7You have left the &6&lUnranked {kit_name} &7queue.'
+    - '&7&m------------------------------------------------'
+  JOIN_RANKED:
+    - '&7&m------------------------------------------------'
+    - '&6&l{kit_name} &7(Ranked)'
+    - '  &7Elo: &c{elo}'
+    - ' '
+    - '&7Searching for match...'
+    - '&7&m------------------------------------------------'
+  LEAVE_RANKED:
+    - '&7&m------------------------------------------------'
+    - '&7You have left the &6&lRanked {kit_name} &7queue.'
+    - '&7&m------------------------------------------------'
+  RANGE_INCREMENT: '&7Searching in ELO range &6[{min_range} -> {max_range}]&7...'
+  NO_ARENAS: '&cNo arenas available'
+  FOUND_RANKED_MATCH: '&7Found opponent &6{name} &7({elo}) &7vs &6{opponent} &7({opponent-elo})'
+  FOUND_UNRANKED_MATCH: '&7Found opponent &6{name} &7vs &6{opponent}'
+MATCH:
+  GIVE_KIT: '&8[&6&lMatch&8] &7Giving you the &c{kit_name} &7kit.'
+  ENDERPEARL_COOLDOWN: '&8[&6&lMatch&8] &7You may not use your &6&lEnderpearl &7for
+    another &6&l{time} second{context}&7.'
+  ENDERPEARL_COOLDOWN_EXPIRED: '&8[&6&lMatch&8] &7Your enderpearl cooldown has now
+    expired.'
+  START_SPECTATING: '&8[&6&lMatch&8] &7You are spectating &6{participant_a} &7vs &6{participant_b}'
+  START_SPECTATING_RANKED: '&8[&6&lMatch&8] &7You are spectating &6{participant_a}
+    &7({participant_a_elo}) &fvs &6{participant_b} &7({participant_b_elo})'
+  NOW_SPECTATING: '&8[&6&lMatch&8] &6{spectator_name} &7is now spectating.'
+  NO_LONGER_SPECTATING: '&8[&6&lMatch&8] &6{spectator_name} &7is no longer spectating.'
+  PLAYING_ARENA_NO_AUTHOR: '&8[&6&lMatch&8] &7You are playing on arena &6{arena_name}&7.'
+  PLAYING_ARENA_AUTHOR: '&8[&6&lMatch&8] &7You are playing on arena &6{arena_name}&7,
+    created by &c{author}&7.'
+  START_TIMER: '&8[&6&lMatch&8] &7The match starts in &6{time} &7second{context}...'
+  STARTED: '&8[&6&lMatch&8] &7The match has started.'
+  WARNING: '&8[&6&lMatch&8] &7Butterfly clicking will likely result in a ban.'
+  CANCELLED:
+    - '&7&m------------------------------------------------'
+    - '&6&lMatch Cancelled!'
+    - '&7 ❖ Cancelled by: &6<cancelled_by>'
+    - ' '
+    - '&7This will not affect your statistics!'
+    - '&7&m------------------------------------------------'
+  END_DETAILS:
+    - '&7&m----------&r&7→ &6&lMatch Ended &7&m←-----------'
+    - '&6&lMatch Results&r &7(Click to view)'
+    - '%INVENTORIES%'
+    - '%ELO_CHANGES%'
+    - '&7&m-----------------------------------'
+  END_WINNER_INVENTORY: '&6Winner - &7'
+  END_LOSER_INVENTORY: '&cLoser - &7'
+  CLICK_TO_VIEW_NAME: '&7{name}'
+  CLICK_TO_VIEW_HOVER: '&7Click to view &6{name}&7''''s inventory.'
+  ELO_CHANGES:
+    - '&7ELO Changes: &c{winning_name} +{winning_elo_mod} ({winning_elo_mod_elo}) &c{losser_name}
+    -{losser_elo_mod} ({losser_elo_mod_elo})'
+  PLAYER_KILLED: '&8[&6&lMatch&8] &c{dead_name} &7was slain by &4{killer_name}&7.'
+  PLAYER_DIED: '&8[&6&lMatch&8] &c{dead_name} &7committed suicide.'
+  BRIDGE_SCORED: '&8[&6&lMatch&8] &c{player} &7scored a point'
+  END_WINNER_TITLE: '&6¡Has ganado!'
+  END_WINNER_SUBTITLE: ''
+  END_LOSER_TITLE: '&4You lost against {winner}'
+  END_LOSER_SUBTITLE: '&4Try once again.'
+REMATCH:
+  SENT_REQUEST:
+    - '&8[&6&lRematch&8] &7You have sent &c{target_name} &7a rematch on arena &c{arena_name}&7.'
+  RECEIVED_REQUEST:
+    - '&8&m--------------------'
+    - '&6&lRematch Request'
+    - '&7● From: &c{sender_name}'
+    - '&7● Map: &c{arena_name}'
+    - '&6&l[CLICK TO ACCEPT]'
+    - '&8&m--------------------'
+  RECEIVED_REQUEST_HOVER: '&7Click to accept.'
+  DO_NOT_HAVE_ANYONE: '&8[&6&lRematch&8] &7You do not have anyone to rematch.'
+  CANCELLED: '&8[&6&lRematch&8] &7You can no longer send that player a rematch.'
+  IS_SENT: '&8[&6&lRematch&8] &7You have already sent a rematch to that player.'
+ARROW_DAMAGE_INDICATOR: '&7[&6&lArrow Range &c({range})&7] &c{damaged_name} &7is now
+  at &c{damaged_health} &c{symbol}&7.'
+FISH_DAMAGE_INDICATOR: '&7[&6&lFish&7] &4{damaged_name} &7is now at &c{damaged_health}
+  &c{symbol}&4.'
+VIEWING_INVENTORY: '&8[&6&lMatch&8] &7You are viewing &c{target_name}&7''s inventory...'
+CLAN:
+  CREATE: '&4Clan {name} create successfully.'
+  SHOW:
+    - '&6&l{name}''s &6&lClan'
+    - '&6&lLeader&7:&7 {leader}'
+    - '&6&lMembers&7:&r {members}'
+    - '&6&lPoints&7:&7 {points}'
+    - '&6&lTournament Wins&7:&7 {tournament_wins}'
+  HELP:
+    - '&6&lClan Help'
+    - '&7/clan create &c(name)'
+    - '&7/clan info &c(name)'
+    - '&7/clan rename &c(new_name)'
+    - '&7/clan invite &c(player_name)'
+    - '&7/clan kick &c(player_name)'
+    - '&7/clan setcolor &c(color)'
+    - '&7/clan disband'
+    - '&7/clan leave'
+    - '&7/clan list'
+  DISBAND: '&7Clan disband by &c{player_name}'
+  LEAVE:
+    PLAYER: '&7You have left the Clan.'
+    BROADCAST: '&c{player_name} &7left the Clan.'
+  INVITE:
+    SENDER: '&7You have invited &6{target_name} &7to join your Clan.'
+    RECEIVER: '&7You have received an invitation from &6{clan_name} &7to join their
+      Clan.'
+  RENAME_BROADCAST: '&7Clan renamed from &6{old_name} &7to &6{new_name}&7.'
+  JOIN_BROADCAST: '&6{player_name} &7entered the Clan.'
+  JOIN: '&7You have entered the Clan.'
+  SET_COLOR_BROADCAST: '&7Clan color change to &6{new_color}&7.'
+  CHAT_PREFIX: '&6[Clan] &r'
+  KICKED:
+    BROADCAST: '&6{target_name} &7has been kicked from the Clan.'
+    PLAYER: '&7You have been kicked from the Clan.'
+  ERROR:
+    PLAYER:
+      NOT_FOUND: '&cYou are not in any Clan.'
+      ALREADY_IN_CLAN: '&cYou are already in a Clan.'
+      ALREADY_IN_CLAN_OTHER: '&6{target_name} &7is already in a Clan.'
+      NOT_IN_YOUR_CLAN: '&6{target_name} &7is not in your Clan.'
+    ALREADY_EXIST: '&cThere is already a Clan with that name.'
+    MAX_LENGTH_NAME: '&cThe maximum size for a name is 6 letters.'
+    MEMBERS_LIMIT: '&cYour Clan is full of players.'
+    ONLY_OWNER: '&cOnly the Clan Leader can do that.'
+    NOT_INVITATION: '&cYou have not received an invitation from this Clan.'
+    INVITATION_EXPIRED: '&cThe invitation has expired.'
+    OWNER_LEAVE: '&cYou cannot leave your own Clan, for that you must put /clan disband.'
+CHAT:
+  CLEAR_CHAT_BROADCAST: '&7The chat has been cleared by &c{sender_name}'
+  MUTE_CHAT_BROADCAST: '&7The chat has been {context} by &c{sender_name}'
+  DELAY_CHAT_ENABLED_BROADCAST: '&7The chat has been delayed by &6{sender_name} &7({delay_time}
+    second{context})'
+  DELAY_CHAT_DISABLED_BROADCAST: '&7The chat delay has been lifted by &6{sender_name}'
+  CHAT_DELAYED: '&cSlow down! &7You may chat again in &6{delay_time} &7seconds.'
+CLASS:
+  CANNOT_USE: '&7You cannot use this for another &6{seconds} &7seconds!'
+  ON_ITEM_EFFECT_USE: '&7You´re giving &6{effect} &7effect your team'
+  BARD_ENOUGH_ENERGY: '&7This effect needs &6{needed-energy} &7energy but you only
+    have &6{energy}'
+  USE_BACKSTAB: '&7You have backstabbed &6{victim}'
+  FAILED_BACKSTAB: '&7Backstab has failed!'
+TOURNAMENT:
+  ALREADY_CREATED: '&7There is already an active tournament.'
+STAFF_MODE:
+  NO_PLAYERS_SPEC: '&cNo players to spectate.'
+  NOW_IN_SPAWN: '&7You have been teleported to spawn'
+  JOIN_STAFF: '&7You have &aenabled &7staffmode!'
+  LEAVE_STAFF: '&7You have &cdisabled &7staffmode!'

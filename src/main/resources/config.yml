@@ -1,0 +1,138 @@
+#=================================================#
+#                                                 #
+#             Omen Configuration            #
+#                                                 #
+#=================================================#
+LICENSE: ''
+
+# Use Omen tablist
+TABLIST_ENABLE: true
+
+# Name shown by the %server% variable in the simple tablist
+SERVER_NAME: 'Omen'
+
+MESSAGE-REPLY-BOOLEAN: true
+ESSENTIAL_SPAWN_LOCATION: world:-9999.617585349535:100.63557196779635:245.40600562996698:180.02081:5.390071
+MOD_MODE: false
+
+# Default language. Currently Supported: English , Espaniol
+DEFAULT_LANG: EN
+
+# You can use 'MONGO' or 'MONGODB' and 'FLATFILE' or 'FILE'
+# If you use the MONGO method you can get information
+# from there for external things like web pages or other statistical things
+SAVE_METHOD: MONGO
+
+# Command to execute on purchase of cosmetic
+PURCHASE-COSMETICS-CMD: pex user {player} setpermission cosmetics.killeffects.{effect}
+
+# Chat formats for GLOBAL & CLAN CHAT
+CHAT:
+  # Global chat format
+  DEFAULT_FORMAT: '{prefix} {player}&7:&r {message}'
+  # Clan chat format
+  CLAN_FORMAT: '&7[{clan}&7] &r{prefix}{player}&7:&r {message}'
+# Match configuration
+MATCH:
+  # How many rounds should a bridge match last
+  ROUNDS_BRIDGE: 3
+  # How many rounds should a ranked sumo match last
+  ROUNDS_RANKED_SUMO: 1
+  # Remove blocks each bridge round
+  REMOVE_BLOCKS_ON_ROUND_END_BRIDGE: false
+  # Remove empty potion bottles
+  REMOVE_POTION_BOTTLE_ON_CONSUME: false
+  # Drop items in inventory on player death
+  DROP_ITEMS_ON_DEATH: false
+  # Fast pot
+  FAST_POTION: false
+  # How many hits needed to win a boxing match
+  BOXING_MAX_HITS: 100
+  # Default Y level that triggers void death/respawn (can be overridden per arena with /arena setvoid)
+  VOID_LEVEL: 30
+
+# Bridge cage templates (set with /bridge setspawnercages red|blue)
+# These keys are created once the command is used; do not set values here manually.
+# BRIDGE:
+#   RED_CAGE_TEMPLATE:
+#     location1: "world:0:0:0:0.0:0.0"
+#     location2: "world:1:1:1:0.0:0.0"
+#   BLUE_CAGE_TEMPLATE:
+#     location1: "world:2:0:2:0.0:0.0"
+#     location2: "world:3:1:3:0.0:0.0"
+
+# FFA configuration
+FFA:
+  # Default FFA Kit
+  KIT: NoDebuff
+  # FFA Safezone Coords
+  SAFEZONE:
+    location1: world:124.0:96.0:-1078.0:0.0:0.0
+    location2: world:126.0:96.0:-1076.0:0.0:0.0
+
+# Queue configuration
+QUEUE:
+  SIZE: 5
+  AMOUNT_PER_FIGHTS: true
+  # Unranked Queue settings
+  UNRANKED:
+    # GUI Title
+    INVENTORY_TITLE: '&6Select a Kit (Unranked)'
+    # kit item color
+    NAME_COLOR: LIGHT_PURPLE
+    # kit item lore
+    LORE:
+    - '&6▸&7Unranked: &d{unranked_fighting} &7fighting, &d{unranked_queue} &7queuing'
+    - '&7▸ Ranked: &d{ranked_fighting} &7fighting, &d{ranked_queue} &7queuing'
+    - ''
+    - '&d&lDaily Streak: &f&l{currentdailystreak}'
+    - '&e1. {firstplayerdaily} &7- &f{currentfirstplayerdaily}'
+    - '&72. {secondplayerdaily} &7- &f{currentsecondplayerdaily}'
+    - '&73. {thirdplayerdaily} &7- &f{currentthirdplayerdaily}'
+    - ''
+    - '&eLeft-Click to join {kit} queue.'
+    - '&eRight-Click to switch queue type.'
+    - ''
+  # Ranked Queue settings
+  RANKED:
+    # GUI Title
+    INVENTORY_TITLE: '&6Select a Kit (Ranked)'
+    # kit item color
+    NAME_COLOR: LIGHT_PURPLE
+    # kit item lore
+    LORE:
+    - '&6▸&7Unranked: &d{unranked_fighting} &7fighting, &d{unranked_queue} &7queuing'
+    - '&7▸ Ranked: &d{ranked_fighting} &7fighting, &d{ranked_queue} &7queuing'
+    - ''
+    - '&d&lDaily Streak: &f&l{currentdailystreak}'
+    - '&e1. {firstplayerdaily} &7- &f{currentfirstplayerdaily}'
+    - '&72. {secondplayerdaily} &7- &f{currentsecondplayerdaily}'
+    - '&73. {thirdplayerdaily} &7- &f{currentthirdplayerdaily}'
+    - ''
+    - '&eLeft-Click to join {kit} queue.'
+    - '&eRight-Click to switch queue type.'
+    - ''
+
+# Party configuration
+PARTY:
+  # Default host party size limit
+  DEFAULT_LIMIT: 50
+  # Vip host party size limit
+  VIP_LIMIT: 100
+
+# Name-tag configuration
+NAMETAGS:
+  # default player color
+  DEFAULT_COLOR: '%color%'
+  # party member color?
+  PARTY_COLOR: AQUA
+  # event participants color?
+  EVENT_COLOR: AQUA
+  # Clan prefix
+  CLAN_FORMAT: '&7[%color%%clan%&7] &r'
+  # Staff prefix
+  STAFF_FORMAT: '&6[Staff] %color%'
+
+
+# Points needed to win a clan tournament?
+WINNING-POINTS-CLAN-TOURNAMENT: 10

@@ -1,0 +1,266 @@
+TABLIST:
+  LEFT:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: ''
+      head: ''
+    '3':
+      text: ''
+      head: ''
+    '4':
+      text: ''
+      head: ''
+    '5':
+      text: ''
+      head: ''
+    '6':
+      text: ''
+      head: ''
+    '7':
+      text: ''
+      head: ''
+    '8':
+      text: ''
+      head: ''
+    '9':
+      text: ''
+      head: ''
+    '10':
+      text: ''
+      head: ''
+    '11':
+      text: ''
+      head: ''
+    '12':
+      text: ''
+      head: ''
+    '13':
+      text: ''
+      head: ''
+    '14':
+      text: ''
+      head: ''
+    '15':
+      text: ''
+      head: ''
+    '16':
+      text: ''
+      head: ''
+    '17':
+      text: ''
+      head: ''
+    '18':
+      text: '&6Discord'
+      head: '{discord}'
+    '19':
+      text: '&7discord.hypractice.com'
+      head: '{light_purple}'
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+  CENTER:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: '&6&lSeason 1'
+      head: ''
+    '3':
+      text: '&7{online}/{slots}'
+      head: ''
+    '4':
+      text: ''
+      head: ''
+    '5':
+      text: ''
+      head: ''
+    '6':
+      text: ''
+      head: ''
+    '7':
+      text: ''
+      head: ''
+    '8':
+      text: ''
+      head: ''
+    '9':
+      text: ''
+      head: ''
+    '10':
+      text: ''
+      head: ''
+    '11':
+      text: ''
+      head: ''
+    '12':
+      text: ''
+      head: ''
+    '13':
+      text: ''
+      head: ''
+    '14':
+      text: ''
+      head: ''
+    '15':
+      text: ''
+      head: ''
+    '16':
+      text: ''
+      head: ''
+    '17':
+      text: ''
+      head: ''
+    '18':
+      text: '&6Twitter'
+      head: '{twitter}'
+    '19':
+      text: '&7@Omen'
+      head: '{light_purple}'
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+  RIGHT:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: ''
+      head: ''
+    '3':
+      text: ''
+      head: ''
+    '4':
+      text: ''
+      head: ''
+    '5':
+      text: '&6&lEvent Information'
+      head: '{aqua}'
+    '6':
+      text: ' &6Name&7: &f{event}'
+      head: ''
+    '7':
+      text: ' &6Host&7: {hoster}'
+      head: ''
+    '8':
+      text: ' &6Players&7: {remaining-players}/{max-players}'
+      head: ''
+    '9':
+      text: ' &6Map&7: &f{map-name}'
+      head: ''
+    '10':
+      text: ''
+      head: ''
+    '11':
+      text: ''
+      head: ''
+    '12':
+      text: ''
+      head: ''
+    '13':
+      text: ''
+      head: ''
+    '14':
+      text: ''
+      head: ''
+    '15':
+      text: ''
+      head: ''
+    '16':
+      text: ''
+      head: ''
+    '17':
+      text: ''
+      head: ''
+    '18':
+      text: '&6TeamSpeak'
+      head: '{brayding}'
+    '19':
+      text: '&7ts.hypractice.com'
+      head: '{light_purple}'
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+  EXTERNAL-RIGHT:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: ''
+      head: ''
+    '3':
+      text: ''
+      head: ''
+    '4':
+      text: ''
+      head: ''
+    '5':
+      text: ''
+      head: ''
+    '6':
+      text: ''
+      head: ''
+    '7':
+      text: ''
+      head: ''
+    '8':
+      text: ''
+      head: ''
+    '9':
+      text: '&6&lYour Information'
+      head: '{player}'
+    '10':
+      text: ' &6Name&7: &f{name}'
+      head: ''
+    '11':
+      text: ' &6Rank&7: &f{rank-suffix}'
+      head: ''
+    '12':
+      text: ' &6Ping&7: &f{ping}'
+      head: ''
+    '13':
+      text: ''
+      head: ''
+    '14':
+      text: ''
+      head: ''
+    '15':
+      text: ''
+      head: ''
+    '16':
+      text: ''
+      head: ''
+    '17':
+      text: ''
+      head: ''
+    '18':
+      text: '&6Website'
+      head: '{ziue}'
+    '19':
+      text: '&7www.hypractice.com'
+      head: '{light_purple}'
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+# -------------------------------------------------------------- #
+#  SIMPLE tablist (toggle en /settings)                           #
+#  Header + jugadores online ordenados por rango (top 20) + footer#
+#  Variables: %player% %online% %max_online% %rank% %prefix%      #
+#  %coins% %ping% %fecha% %server% <store> <discord> <teamspeak>  #
+#  <twitter> <website> + PlaceholderAPI (%custom%)                #
+# -------------------------------------------------------------- #
+SIMPLE:
+  HEADER:
+    - ''
+    - '&6&lOmen Network'
+    - '&7%server%'
+    - ''
+    - '&7Players&f: &6%online%&7/&f%max_online%'
+  FOOTER:
+    - ''
+    - '&7Your rank&f: &6%rank%'
+    - '&7Ping&f: &6%ping% &7ms'
+    - ''
+    - '&7Store&f: &6<store>'
+    - '&7Discord&f: &6<discord>'

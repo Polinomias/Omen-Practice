@@ -1,0 +1,39 @@
+FAILED_LOAD_PROFILE: '&6Failed to load your profile. Try again later.'
+MOTD:
+  - '                  &6&lOmen'
+  - '            &7High Quality Practice core'
+DISCORD: discord.hypractice.com
+STORE: store.hypractice.com
+TEAMSPEAK: ts.hypractice.com
+TWITTER: '@Omen'
+WEBSITE: hypractice.com
+TABLIST:
+  # DESACTIVADO: el header/footer del tablist ahora se toma de tablist/*.yml
+  # (SIMPLE.HEADER / SIMPLE.FOOTER), tanto para el modo detallado como el simple.
+  HEADER: ''
+  FOOTER: ''
+ELO:
+  VIEW_FORMAT: " &6{kit} &f{elo}"
+  VIEW_YOUR:
+    - '{bars}'
+    - ' &6&lElo'
+    - ''
+    - '{format}'
+    - '{bars}'
+  VIEW_OTHER:
+    - '{bars}'
+    - ' &6&lElo {player}'
+    - ''
+    - '{format}'
+    - '{bars}'
+DUEL:
+  SELECT:
+    ARENA_MENU:
+      TITLE: '&6&lSelect an arena'
+      MATERIAL: PAPER
+      NAME: '&6&l{name}'
+      RANDOM_MATERIAL: NETHER_STAR
+      RANDOM_NAME: '&6Random Arena'
+    KIT_MENU:
+      TITLE: '&6&lSelect a kit'
+      NAME: '&6&l{name}'

@@ -1,0 +1,420 @@
+# Settings menu configuration
+SETTINGS-INVENTORY:
+  TITLE: '&6&lPlayer Settings'
+  NAME: <setting_name>
+  SIZE: 1
+  ENABLED: '&6&l   > '
+  DISABLED: '&6&l   > '
+  UNSELECTED: '&7    '
+  NO-PERMISSION: '&67This feature requires a rank to be accessed, buy it at https://store.hypractice.com'
+  TOP-SPLITTER: '&8&m----------------------------'
+  BOTTOM-SPLITTER: '&8&m----------------------------'
+  SETTINGS:
+    RESET_SETTINGS:
+      NAME: '&6&lReset Settings'
+      SLOT: 8
+      ICON: WATCH
+      LORE:
+        - '&7Click here to reset'
+        - '&7all of your settings.'
+      SHOW: true
+    DUEL_REQUEST:
+      NAME: '&6&lToggle Duel Requests'
+      SLOT: 0
+      ICON: DIAMOND_SWORD
+      LORE:
+        - ''
+        - '&7If enabled, players will be'
+        - '&7able to send you duel requests.'
+        - ' '
+      O-ENABLED: '&7Allow other players duel you'
+      O-DISABLED: '&7Don''t allow other players duel you'
+      SHOW: true
+    BLOCKHIT:
+      NAME: '&6&lBlockhit Sound'
+      SLOT: 7
+      ICON: IRON_SWORD
+      LORE:
+        - ''
+        - '&7If enabled, you will hear'
+        - '&7a sound when someone hits'
+        - '&7you while you are blocking.'
+        - ' '
+      O-ENABLED: '&7Hear the blockhit sound'
+      O-DISABLED: '&7Mute the blockhit sound'
+      SHOW: true
+    NEW-CONVERSATIONS:
+      NAME: '&6&lToggle New Conversations'
+      SLOT: 1
+      ICON: BOOK
+      LORE:
+        - ''
+        - '&7If enabled, players will be'
+        - '&7able to message you privately.'
+        - ' '
+      O-ENABLED: '&7Allow other players message you'
+      O-DISABLED: '&7Don''t allow other message you'
+      SHOW: true
+    PUBLIC-CHAT:
+      NAME: '&6&lToggle Public Chat'
+      SLOT: 2
+      ICON: PAPER
+      LORE:
+        - ''
+        - '&7If enabled, you will be'
+        - '&7able to see public chat'
+        - ' '
+      O-ENABLED: '&7Allow yourself to see public chat'
+      O-DISABLED: '&7Don''t allow yourself to see public chat'
+      SHOW: true
+    ALLOW_SPECTATORS:
+      NAME: '&6&lAllow Spectators'
+      SLOT: 3
+      ICON: EMERALD
+      LORE:
+        - '&7If enabled, players can spectate'
+        - '&7your matches with /spectate.'
+        - ' '
+      O-ENABLED: '&7Let players spectate your matches'
+      O-DISABLED: '&7Don''t let players spectate your matches'
+      SHOW: true
+    TOGGLE_SCOREBOARD:
+      NAME: '&6&lToggle Scoreboard'
+      SLOT: 4
+      ICON: PAINTING
+      LORE:
+        - '&7If enabled, you will be'
+        - '&7able to see the scoreboard.'
+        - ' '
+      O-ENABLED: '&7Show match scoreboard'
+      O-DISABLED: '&7Hide match scoreboard'
+      SHOW: true
+    MESSAGE-SOUNDS:
+      NAME: '&6&lToggle Message Sounds'
+      SLOT: 5
+      ICON: FLINT
+      LORE:
+        - '&7If enabled, you will be able'
+        - '&7to be pinged upon mention'
+        - ' '
+      O-ENABLED: '&7Hear sound on mention'
+      O-DISABLED: '&7Deafen sound on mention'
+      SHOW: true
+    VANILLA_TAB:
+      NAME: '&6&lTablist Mode'
+      SLOT: 6
+      ICON: QUARTZ
+      LORE:
+        - '&7Choose your tablist style,'
+        - '&7Simple shows just the players'
+        - '&7and Detailed shows all the info.'
+        - ' '
+      O-ENABLED: '&7Tablist: &eSimple'
+      O-DISABLED: '&7Tablist: &eDetailed'
+      SHOW: true
+    DEATH_EFFECT_SETTINGS:
+      NAME: '&6&lDeath Effects'
+      SLOT: 7
+      ICON: SKULL_ITEM
+      LORE:
+        - '&7Click here to select your'
+        - '&7preferred death effect.'
+      SHOW: true
+    MATCHMAKING_SETTINGS:
+      NAME: '&6&lMatchmaking Settings'
+      SLOT: 8
+      ICON: ENCHANTED_BOOK
+      LORE:
+        - '&7Click here to modify your'
+        - '&7matchmaking settings.'
+      SHOW: true
+
+# Party menu configuration
+PARTY-MENU:
+  # Menu title
+  TITLE: '&6Select an event'
+  KIT-TITLE: '&6Select a kit'
+  KIT-COLOR: '&6'
+  SIZE: 5
+  KICK:
+    NAME: '&7Party Kick'
+    MENU:
+      NAME: '&6{name}'
+      LORE:
+        - '&8&m--------------------------------'
+        - ' &fClick to kick a player'
+        - '&8&m--------------------------------'
+    BUTTON:
+      NAME: '&8Kick a player'
+      LORE:
+        - '&8&m--------------------------------'
+        - ' &fClick to kick a player'
+        - '&8&m--------------------------------'
+  ANNOUNCE:
+    NAME: '&7Announce Party'
+    LORE:
+      - '&8&m--------------------------------'
+      - ' &fCooldown: &6{time}'
+      - ''
+      - '&6Click to announce party'
+      - '&8&m--------------------------------'
+  PRIVACY:
+    NAME: '&7Change Privacy Settings'
+    LORE:
+      - '&8&m--------------------------------'
+      - ' &fPrivacy Mode: &6{privacy}'
+      - ''
+      - '&6Click to change privacy'
+      - '&8&m--------------------------------'
+  TYPES:
+    FFA:
+      ENABLED: true
+      NAME: '&6FFA'
+      SLOT: 11
+      LORE:
+        - '&8&m--------------------------------'
+        - ' &fA fight against all'
+        - ' &flast player alive wins.'
+        - ' '
+        - '&6Click to play!'
+        - '&8&m--------------------------------'
+    SPLIT:
+      ENABLED: true
+      NAME: '&6Split'
+      SLOT: 13
+      LORE:
+        - '&8&m--------------------------------'
+        - ' &fA fight divided into teams'
+        - ' &fwho will then fight for victory'
+        - ' '
+        - '&6Click to play!'
+        - '&8&m--------------------------------'
+    REDROVER:
+      ENABLED: true
+      NAME: '&6Redrover'
+      SLOT: 15
+      LORE:
+        - '&8&m--------------------------------'
+        - ' &fFight in a series of gamemodes'
+        - ' &funtil there is a winner'
+        - ' '
+        - '&6Click to play!'
+        - '&8&m--------------------------------'
+
+# Death Effects menu configuration
+DEATH-EFFECTS:
+  TITLE: "&6&lDeath Effects"
+  NAME: '&6{effect}'
+  NO-PERMISSION: "&cYou don't own this death effect."
+  PERMISSION: "&eClick to select this death effect."
+  ALREADY-SELECTED: "&7That death effect is already selected."
+  ALREADY-OWN: "&7You already own this death effect."
+  NO-FUNDS: "&cYou don't have enough money to purchase this death effect."
+  PURCHASED: "&7You have just purchased {effect} for {coins} coins."
+  PRICE: "&7{price}"
+  SELECTED: '{effect}&7 is now set as your death effect.'
+  PURCHASE-LORE:
+    - '&8&m----------------------'
+    - ' &fPrice: &6{price}'
+    - ' '
+    - '&e{already-own}'
+    - '&8&m----------------------'
+  LORE:
+    - ''
+    - '&7Click to select the {effect} death effect'
+    - ''
+    - '&7Selected death effect: {playerEffect}'
+    - '{viewStatus}'
+    - ''
+
+# Matches menu configuration
+MATCH-LIST:
+  TITLE: "&6Current matches &7({amount})"
+  SIZE: 3
+  NAME: "&6&l{p1} vs {p2}"
+  LORE:
+    - "&7{type}"
+    - ""
+    - "&6Kit: &7{kit}"
+    - "&6Arena: &7{arena}"
+    - "&6Duration: &7{duration}"
+    - "&6Spectators: &7{spectators}"
+    - ""
+    - "&7» Click to spectate «"
+
+# Cosmetics configuration
+COSMETICS:
+  TITLE: '&7Cosmetics'
+  SHOP:
+    ITEM-NAME: '&6Shop'
+    LORE:
+      - '&8&m----------------------'
+      - ' '
+      - '&eClick to open.'
+      - '&8&m----------------------'
+  KILL-EFFECTS:
+    ITEM-NAME: '&6Kill Effects'
+    LORE:
+      - '&8&m----------------------'
+      - ' '
+      - '&eClick to open.'
+      - '&8&m----------------------'
+  TAGS:
+    ITEM-NAME: '&6Tags'
+    LORE:
+      - '&8&m----------------------'
+      - ' '
+      - '&eClick to open.'
+      - '&8&m----------------------'
+
+# Coin shop configuration
+COIN-SHOP:
+  TITLE: '&8Coin Shop'
+
+  RANK:
+    PURCHASE: '&7Purchased {rank} for {price} coins.'
+    ALREADY-OWN: '&7You already own this rank.'
+  TAG:
+    PURCHASE: '&7Purchased {tag} for {price} coins.'
+    ALREADY-OWN: '&7You already own this tag.'
+
+  COSMETICS:
+    ITEM-NAME: '&6Cosmetics'
+    LORE:
+      - '&8&m----------------------'
+      - ' '
+      - '&eClick to open.'
+      - '&8&m----------------------'
+
+  KILL-EFFECTS:
+    ITEM-NAME: '&6Kill Effects'
+    ALREADY-OWN: '&7Already bought'
+    NO-PERMS: '&7No Perms'
+    LORE:
+      - '&8&m----------------------'
+      - ' &fBalance: &6{coins}'
+      - ' '
+      - '&eClick to open.'
+      - '&8&m----------------------'
+
+  RANK-SHOP:
+    ITEM-NAME: '&6Ranks'
+    RANK-NAME: '&6'
+    ALREADY-OWN: '&7Already bought'
+    NO-PERMS: '&7No Perms'
+    PURCHASE-LORE:
+      - '&8&m----------------------'
+      - ' &fPrice: &6{price}'
+      - ' '
+      - '&e{already-own}'
+      - '&8&m----------------------'
+    LORE:
+      - '&8&m----------------------'
+      - ' &fBalance: &6{coins}'
+      - ' '
+      - '&eClick to open.'
+      - '&8&m----------------------'
+
+  TAG-SHOP:
+    ITEM-NAME: '&6Tags'
+    TAG-NAME: '&6'
+    ALREADY-OWN: '&7Already bought'
+    NO-PERMS: '&7No Perms'
+    PURCHASE-LORE:
+      - '&8&m----------------------'
+      - ' &fPrice: &6{price}'
+      - ' '
+      - '&e{already-own}'
+      - '&8&m----------------------'
+    LORE:
+      - '&8&m----------------------'
+      - ' &fBalance: &6{coins}'
+      - ' '
+      - '&eClick to open.'
+      - '&8&m----------------------'
+
+# Queues menu configuration
+QUEUES:
+  # If enabled, multi-queue menu will be enabled & Single queue items will automatically be disabled
+  ENABLED: false
+  # Whether empty menu slots should be filled
+  PLACEHOLDER-ITEMS-ENABLED: true
+  # Item used to fill empty menu slots
+  PLACEHOLDER-ITEM-MATERIAL: STAINED_GLASS_PANE
+  PLACEHOLDER-ITEM-DATA: 7
+  # Menu title
+  TITLE: '&8Queues'
+  # Menu size in ROWS
+  # Each row has 9 slots (0-8)
+  SIZE: 5
+  TYPES:
+    UNRANKED:
+      ENABLED: true
+      NAME: '&6&lUnranked'
+      SLOT: 9
+      ICON: IRON_SWORD
+      LORE:
+        - '&8&m--------------------------------'
+        - '&7Casual 1v1''s matches'
+        - '&7with no loss penalty.'
+        - ' '
+        - '&6Click to play!'
+        - '&8&m--------------------------------'
+    RANKED:
+      ENABLED: true
+      NAME: '&6&lRanked'
+      SLOT: 11
+      ICON: DIAMOND_SWORD
+      DATA: 0
+      LORE:
+        - '&8&m--------------------------------'
+        - '&7Casual 1v1''s matches with'
+        - '&7a ranked aspect to them. This'
+        - '&7includes ELO.'
+        - ' '
+        - '&6Click to play!'
+        - '&8&m--------------------------------'
+    EVENT:
+      ENABLED: true
+      NAME: '&6&lEvent'
+      SLOT: 14
+      ICON: WOODEN_SWORD
+      LORE:
+        - '&8&m--------------------------------'
+        - '&7Host an event'
+        - ' '
+        - '&6Click to host!'
+        - '&8&m--------------------------------'
+    FFA:
+      ENABLED: true
+      NAME: '&6&lFFA'
+      SLOT: 17
+      ICON: GOLD_AXE
+      DATA: 0
+      LORE:
+        - '&8&m--------------------------------'
+        - '&7Make your way through the'
+        - '&7course and beat the others!'
+        - '&7The player to reach the goal wins'
+        - ' '
+        - '&fPlaying: &6<players>'
+        - '&fKit: &6<kit>'
+        - ' '
+        - '&6Click to play!'
+        - '&8&m--------------------------------'
+
+# Statistics menu configuration
+STATS_MENU:
+  # Menu title
+  TITLE: '&6&l{player} Statistics'
+  # Item name
+  ITEM_NAME: '&6&l{kit}'
+  # GUI Size (ROWS)
+  SIZE: 6
+  # Lore
+  DESCRIPTION:
+    - '{bars}'
+    - '&6&lElo: &7{elo}'
+    - '&6&lWins: &7{wins}'
+    - '&6&lLosses: &7{losses}'
+    - '{bars}'

@@ -1,0 +1,367 @@
+TITLE-TASK: 0.3
+TITLE:
+  - '&6&lPRACTICE'
+  - '&6&lPRACTICE'
+  - '&6&lPRACTICE'
+  - '&7&lP&6&lRACTICE'
+  - '&7&lPR&6&lACTICE'
+  - '&7&lPRA&6&lCTICE'
+  - '&7&lPRAC&6&lTICE'
+  - '&7&lPRACT&6&lICE'
+  - '&7&lPRACTI&6&lCE'
+  - '&7&lPRACTIC&6&lE'
+  - '&7&lPRACTIC&6&lE'
+  - '&7&lPRACTIC&6&lE'
+  - '&7&lPRACTICE'
+  - '&7&lPRACTICE'
+  - '&6&lPRACTICE'
+  - '&6&lPRACTICE'
+FOOTER-ENABLED: true
+FOOTER-TASK: 0.3
+FOOTER:
+  - '&6hypractice.com'
+LINES:
+  BARS: '&7&m----------------------'
+  LOBBY:
+    - '&6Online&7: &7{online}'
+    - '&6Fighting&7: &7{in-fights}'
+    - '&6Queueing&7: &7{in-queues}'
+  IN-QUEUE:
+    - '{bars}'
+    - '&6&l{queue}'
+    - '&6Time&7: &7{elapsed}'
+    - '{ranked}'
+  RANKED-QUEUE: '&7ELO Range: &6{min-range} -> {max-range}'
+  PINGRANGE-QUEUE: '&7Ping Range: &6{range}'
+  PARTY:
+    LINES:
+      - '{bars}'
+      - '&6Your Party'
+    MEMBERS-FORMAT: ' &7* &6{player}'
+    INFO:
+      - ' &6Leader&7: &7{leader}'
+      - ' &6Size&7: &7{size}'
+CLAN:
+  LINES:
+    - '{bars}'
+    - '&6Clan&7: &7{color}{name}'
+    - '  &6Online&7: &7{size}'
+STAFF_MODE:
+  LOBBY:
+    - '&6&lSTAFFMODE'
+    - ' &7* &6&lPlayers&7: &7{players} &7({staffs})'
+    - ' &7* &6&lIn Fight&7: &7{in-fight}'
+    - ' &7* &6&lVanish&7: &7{vanished}'
+    - ' &7* &6&lRank&7: &7{nightmare-rank}'
+  SPECTATING:
+    - '&6&lVIEWING MATCH'
+    - ' &7* &e{playerA}'
+    - ' &7* &6{playerB}'
+    - ''
+    - ' &7* &6&lDuration&7: &7{duration}'
+    - ' &7* &6&lState&7: &7{state}'
+    - ' &7* &6&lTPS&7: &7{tps}'
+FIGHTS:
+  SPECTATING:
+    - '&6&lVIEWING MATCH'
+    - ' &7* &e{playerA}'
+    - ' &7* &6{playerB}'
+    - ''
+    - ' &7* &6&lDuration&7: &7{duration}'
+    - ' &7* &6&lArena&7: &7{arena}'
+    - ' &7* &6&lKit&7: &7{kit}'
+  SPECTATING_BOXING:
+    - '&6&lVIEWING MATCH'
+    - ' &7* &e{playerA}'
+    - ' &7* &6{playerB}'
+    - ''
+    - ' &7* &6&lDuration&7: &7{duration}'
+    - ' &7* &6&lArena&7: &7{arena}'
+    - ' &7* &6&lKit&7: &7{kit}'
+  FFA:
+    - '&6&lPlaying FFA:'
+    - ' &6{kit}'
+    - ''
+    - ' &7Players: &6{players}'
+    - ' &7Your Ping: &6{ping}'
+  PARTY-FFA:
+    IS-ALIVE:
+      - '&6&lMatch'
+      - ' &7Duration&7: &6{duration}'
+      - ' &7Opponents&7: &6{opponents-size}'
+    IS-DEAD-OR-SPECTATOR:
+      - '&6&lKit&7: &7{kit}'
+      - '&6&lDuration&7: &7{duration}'
+      - '&6&lTeams&7: &7{teams}'
+  1V1:
+    LIVES-MODE:
+      - '&6&lMatch'
+      - ' &7Duration&7: &6{duration}'
+      - ' &7Opponent&7: &6{opponent}'
+      - ' &7Your Ping&7: &6{player-ping}'
+      - ' &7Opponent Ping&7: &6{opponent-ping}'
+      - ''
+      - ' &cR &7Red&7: {redLives}'
+      - ' &6B &7Blue&7: {blueLives}'
+    BEDFIGHT-MODE:
+      - '&6&lMatch'
+      - ' &7Duration&7: &6{duration}'
+      - ' &7Opponent&7: &6{opponent}'
+      - ' &7Your Ping&7: &6{player-ping}'
+      - ' &7Opponent Ping&7: &6{opponent-ping}'
+      - ''
+      - ' &cR &7Red&7: {redHasBed}'
+      - ' &6B &7Blue&7: {blueHasBed}'
+    BOXING-MODE:
+      - '&6&lMatch'
+      - ' &7Duration&7: &7{duration}'
+      - ' &7Opponent&7: &6{opponent}'
+      - ' &7Your Ping&7: &6{player-ping}'
+      - ' &7Opponent Ping&7: &6{opponent-ping}'
+      - ''
+      - '&6&lHits: &7{hits}'
+      - ' &6&lYou: &7{your-hits}'
+      - ' &6&lThem: &7{opponent-hits}'
+      - ' &6&lCombo: &7{combo}'
+    LINES:
+      - '&6&lMatch'
+      - ' &7Duration&7: &7{duration}'
+      - ' &7Opponent&7: &7{opponent}'
+      - ' &7Your Ping&7: &6{player-ping}'
+      - ' &7Opponent Ping&7: &6{opponent-ping}'
+      - ' {bridge}'
+      - ' {rounds}'
+    POINTS-MODE:
+      - '&6&lMatch'
+      - ' &7Duration&7: &7{duration}'
+      - ' &7Opponent&7: {opponent-color}{opponent}'
+      - ' &7Your Ping&7: &6{player-ping}'
+      - ' &7Opponent Ping&7: &6{opponent-ping}'
+      - ''
+      - '&cRed&7: {red-points}'
+      - '&9Blue&7: {blue-points}'
+      - '&6Kills&7: &f{kills}'
+  SMALL-TEAM:
+    LINES:
+      - '&6&lMatch'
+      - ' &7Duration&7: &6{duration}'
+      - ' &7Author&7: &6{arena-author}'
+      - ''
+      - ' {bridge}'
+      - ' {no-bridge}'
+      - ' {rounds}'
+    NO-BRIDGE:
+      PLAYERS-FORMAT: ' {player}'
+      OPPONENTS-FORMAT: ' {opponent}'
+      LINES:
+        - '&6&lTeam &7(&7{team-alive}&7/&7{team-size}&7)'
+        - '{players}'
+        - ''
+        - '&6&lOpponents &7(&7{opponent-alive}&7/&7{opponent-size}&7)'
+        - '{opponents}'
+  BIG-TEAM:
+    LINES:
+      - '&6&lDuration&7: &7{duration}'
+      - '&6&lAuthor&7: &7{arena-author}'
+      - '&6&lTeam: &7(&7{team-alive}&7/&7{team-size}&7)'
+      - '&6&lOpponents: &7(&7{opponent-alive}&7/&7{opponent-size}&7)'
+      - '{bridge}'
+      - '{rounds}'
+  BRIDGE-FORMAT:
+    LINES:
+      - '&6&lKills&7: &7{kills}'
+      - '{points}'
+    RED: '&6[R]&7:&7 {string-points}'
+    BLUE: '&6[B]&7:&7 {string-points}'
+  BEDFIGHT-FORMAT:
+    LINES:
+      - ''
+    RED: '&6[RED]&7 {hasBed}'
+    BLUE: '&9[BLUE]&7 {hasBed}'
+  ON-END-ROUND-FOR-NEXT:
+    - '&6&lDuration&7: &7{duration}'
+    - '&6&lAuthor&7: &7{arena-author}'
+  ROUND-START: '&6&lRounds&7: &r{round}'
+TOURNAMENTS:
+  SOLO:
+    LINES:
+      - '{bars}'
+      - '&6&lSolo Tournament'
+      - '&6&lKit&7: &7{kit}'
+      - '&6&lPlayers&7: &7{size}&7/&6{limit}'
+      - '&6&lState&7: &7{state}'
+    IN-FIGHT:
+      - '&6&lRound&7: &7#{round}'
+    ON-END:
+      - '&6&lWinner: &7{player}'
+  TEAMS:
+    LINES:
+      - '{bars}'
+      - '&6&lTeams Tournament'
+      - '&6&lKit&7: &7{kit}'
+      - '&6&lTeams&7: &7{size}&6/&7{limit}'
+      - '&6&lState&7: &7{state}'
+    IN-FIGHT:
+      - '&6&lRound&7: &7#{round}'
+    ON-END:
+      - '&6&lWinner: &7{player} &7Team'
+  CLANS:
+    LINES:
+      - '{bars}'
+      - '&6&lClans Tournament'
+      - '&6&lKit&7: &7{kit}'
+      - '&6&lTeams&7: &7{size}&6/&7{limit}'
+      - '&6&lState&7: &7{state}'
+    IN-FIGHT:
+      - '&6&lRound&7: &7#{round}'
+    ON-END:
+      - '&6&lClan Winner: &7{player}'
+EVENTS:
+  GULAG:
+    ROUND:
+      - ' &6&lRound&7: &7{round}'
+    LINES:
+      - '&6&lEvent &7({event-name})'
+      - ' &6&lPlayers&7: &7{players}&7/&7{max-players})'
+    WAITING-FOR-PLAYERS:
+      - ' &7Waiting for players'
+    STARTING-EVENT:
+      - ' &7Starting In&7: &6{time}'
+    STARTING-ROUND:
+      - ' &7&l* &6&lStarting Round&7: &7{time}'
+    PLAYING-ROUND:
+      - '&8{bars}'
+      - '&7{playerA}'
+      - '&6vs'
+      - '&7{playerB}'
+    ENDING-ROUND:
+      - '&8{bars}'
+      - '&7Waiting...'
+    ENDING-EVENT:
+      - ' &6&lRounds&7: &7{rounds}'
+      - '&8{bars}'
+      - '&6&lWinner&7: &7{winner}'
+    MAP-VOTES:
+      - '&8{bars}'
+      - '&6&lMap Votes'
+      - '{votes-format}'
+    VOTES-FORMAT: ' &6&l{map-name} &7({size} votes)'
+  BRACKETS:
+    ROUND:
+      - ' &6&lRound&7: &7{round}'
+    LINES:
+      - '&6&lEvent &7({event-name})'
+      - ' &6&lPlayers&7: &7{players}&7/&7{max-players})'
+    WAITING-FOR-PLAYERS:
+      - ' &7Waiting for players'
+    STARTING-EVENT:
+      - ' &7Starting In&7: &6{time}'
+    STARTING-ROUND:
+      - ' &7&l* &6&lStarting Round&7: &7{time}'
+    PLAYING-ROUND:
+      - '&8{bars}'
+      - '{playerA}'
+      - '&6vs'
+      - '{playerB}'
+    ENDING-ROUND:
+      - '&8{bars}'
+      - '&7Waiting...'
+    ENDING-EVENT:
+      - ' &7&l* &6&lRounds&7: &7{rounds}'
+      - '&8{bars}'
+      - '&6&lWinner&7: &7{winner}'
+    MAP-VOTES:
+      - '&8{bars}'
+      - '&6&lMap Votes'
+      - '{votes-format}'
+    VOTES-FORMAT: ' &6&l{map-name} &7({size} votes)'
+  SUMO:
+    ROUND:
+      - '  &6&lRound&7: &7{round}'
+    LINES:
+      - '&6&lEvent &7({event-name})'
+      - ' &6&lPlayers&7: &7{players}&7/&7{max-players})'
+    WAITING-FOR-PLAYERS:
+      - ' &7Waiting for players'
+    STARTING-EVENT:
+      - ' &7Starting In&7: &6{time}'
+    STARTING-ROUND:
+      - '  &6&lStarting&7: &7{time}'
+    PLAYING-ROUND:
+      - '&8{bars}'
+      - '&6{playerA}'
+      - '&7vs'
+      - '&6{playerB}'
+    ENDING-ROUND:
+      - '&8{bars}'
+      - '&7Waiting...'
+    ENDING-EVENT:
+      - '  &6&lRounds&7: &7{rounds}'
+      - '&8{bars}'
+      - '&6&lWinner&7: &7{winner}'
+    MAP-VOTES:
+      - '&8{bars}'
+      - '&6&lMap Votes'
+      - '{votes-format}'
+    VOTES-FORMAT: ' &6&l{map-name} &7({size} votes)'
+  SPLEEF:
+    LINES:
+      - '&6&lEvent &7({event-name})'
+      - ' &6&lPlayers&7: &7{players}&7/&7{max-players})'
+    WAITING-FOR-PLAYERS:
+      - ' &7Waiting for players'
+    STARTING-EVENT:
+      - ' &7Starting In&7: &6{time}'
+    ENDING-ROUND:
+      - '&8{bars}'
+      - '&7Waiting...'
+    ENDING-EVENT:
+      - '&8{bars}'
+      - '&6&lWinner&7: &7{winner}'
+    MAP-VOTES:
+      - '&8{bars}'
+      - '&6&lMap Votes'
+      - '{votes-format}'
+    VOTES-FORMAT: ' &6&l{map-name} &7({size} votes)'
+  TNTRUN:
+    LINES:
+      - '&6&lEvent &7({event-name})'
+      - ' &6&lPlayers&7: &7{players}&7/&7{max-players})'
+    WAITING-FOR-PLAYERS:
+      - ' &7Waiting for players'
+    STARTING-EVENT:
+      - ' &7Starting In&7: &6{time}'
+    ENDING-ROUND:
+      - '&8{bars}'
+      - '&7Waiting...'
+    ENDING-EVENT:
+      - '&8{bars}'
+      - '&6&lWinner&7: &7{winner}'
+    MAP-VOTES:
+      - '&8{bars}'
+      - '&6&lMap Votes'
+      - '{votes-format}'
+    VOTES-FORMAT: ' &6&l{map-name} &7({size} votes)'
+  TNTTAG:
+    LINES:
+      - '&6&lEvent &7({event-name})'
+      - ' &6&lPlayers&7: &7{players}&7/&7{max-players})'
+    WAITING-FOR-PLAYERS:
+      - ' &7Waiting for players'
+    STARTING-EVENT:
+      - ' &7Starting In&7: &6{time}'
+    ENDING-ROUND:
+      - '&8{bars}'
+      - '&7Waiting...'
+    PLAYING-ROUND:
+      - ''
+      - '&6Bomb&7: &7{bomb}'
+      - '&6Remaining&7: &7{time}{context}'
+    ENDING-EVENT:
+      - '&8{bars}'
+      - '&6&lWinner&7: &7{winner}'
+    MAP-VOTES:
+      - '&8{bars}'
+      - '&6&lMap Votes'
+      - '{votes-format}'
+    VOTES-FORMAT: ' &6&l{map-name} &7({size} votes)'

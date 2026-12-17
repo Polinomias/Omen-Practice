@@ -1,0 +1,9 @@
+main: com.hysteria.practice.HyPractice
+name: Omen
+version: ${project.version}
+authors: ["xPolinomias"]
+depend:
+  - ProtocolLib
+  - Nightmare
+softdepend:
+  - HolographicDisplays

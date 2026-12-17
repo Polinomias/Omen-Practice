@@ -1,0 +1,314 @@
+# ABILITIES CONFIGURATION
+SWITCHER:
+  ICON:
+    DISPLAYNAME: '&6&lSwitcher'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Swap places with your opponent.'
+      - '&7&m------------------------------------------'
+    MATERIAL: SNOW_BALL
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+    TARGET:
+      - ''
+      - ' &6►  &7%PLAYER% has hit you with &6%ABILITY%'
+      - ' &6►  &7You have swaped position with &6%PLAYER% &7position.'
+      - ''
+GUARDIAN_ANGEL:
+  ICON:
+    DISPLAYNAME: '&6&lGuardian Angel'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Right Click to receive full heatlh'
+      - '&7Only works on 3 hearts or lower.'
+      - '&7&m------------------------------------------'
+    MATERIAL: GOLD_NUGGET
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+NINJA_STAR:
+  ICON:
+    DISPLAYNAME: '&6&lNinja Star'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Right Click to teleport to the player'
+      - '&7that has last dealt damage to you.'
+      - '&7&m------------------------------------------'
+    MATERIAL: NETHER_STAR
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used %ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+    TARGET:
+      - ''
+      - ' &6►  &6%PLAYER% &7has used &6%ABILITY%'
+      - ' &6►  &6%PLAYER% &7teleported to your position.'
+      - ''
+TANK_INGOT:
+  ICON:
+    DISPLAYNAME: '&6&lTank Ingot'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Right Click this ability to'
+      - '&7gain resistance 3 for 10 seconds.'
+      - '&7&m------------------------------------------'
+    MATERIAL: IRON_INGOT
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+STRENGTH:
+  ICON:
+    DISPLAYNAME: '&6&lStrength'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Right Click to receive strength 2.'
+      - '&7&m------------------------------------------'
+    MATERIAL: BLAZE_POWDER
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+POCKET_BARD:
+  ICON:
+    DISPLAYNAME: '&6&lPocket Bard'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Right Click to receive a random effect.'
+      - '&7Regen, Resistance, Speed or Strength'
+      - '&7&m------------------------------------------'
+    MATERIAL: INK_SACK
+    DATA: 14
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+SWAPPER_AXE:
+  ICON:
+    DISPLAYNAME: '&6&lSwapper Axe'
+    DESCRIPTION:
+      - '&7Default desc.'
+    MATERIAL: DIAMOND_AXE
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+    TARGET:
+      - ''
+      - ' &6►  &6%PLAYER% &7has used %ABILITY%'
+      - ' &6►  &7Your helmet take off in 5 seconds.'
+      - ''
+SCRAMMBLER:
+  ICON:
+    DISPLAYNAME: '&6&lScrambler'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Hit a player to scramble their inventory.'
+      - '&7&m------------------------------------------'
+    MATERIAL: STICK
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+    TARGET:
+      - ''
+      - ' &6►  &6%PLAYER% &7has used &6%ABILITY%'
+      - ' &6►  &7Your inventory has been scrammbler.'
+      - ''
+COMBO:
+  ICON:
+    DISPLAYNAME: '&6&lCombo'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7If you are in combat with a player, right click'
+      - '&7this item and how many amount of hits you get in 10'
+      - '&7seconds is how long you will receive strength 2 for.'
+      - '&7&m------------------------------------------'
+    MATERIAL: RAW_FISH
+    DATA: 3
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+EFFECT_DISABLER:
+  ICON:
+    DISPLAYNAME: '&6&lEffect Disabler'
+    DESCRIPTION:
+      - '&7Default desc.'
+    MATERIAL: SLIME_BALL
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used %ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+    TARGET:
+      - ''
+      - ' &6►  &7%PLAYER% has used %ABILITY%'
+      - ' &6►  &7Your effects has been removed.'
+      - ''
+LUCKY_INGOT:
+  ICON:
+    DISPLAYNAME: '&6&lLucky Ingot'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Right Click to activate ability.'
+      - '&7Contains either bad or good effects'
+      - '&7&m------------------------------------------'
+    MATERIAL: GOLD_INGOT
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+WAYPOINT:
+  ICON:
+    DISPLAYNAME: '&6&lWaypoint'
+    DESCRIPTION:
+      - '&7Default desc.'
+    MATERIAL: WATCH
+    DATA: 0
+  COOLDOWN: 60
+  ON-TELEPORT: '&7You have successfully teleported to the old location with Waypoint
+    ability.'
+  TELEPORT-COOLDOWN: 15
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used %ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+ANTI_TRAPPER:
+  ICON:
+    DISPLAYNAME: '&6&lExotic Bone'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Right click the player 3 times to bone a player'
+      - '&7which will prevent the opponent from building,'
+      - '&7interacting, or breaking any type of block.'
+      - '&7&m------------------------------------------'
+    MATERIAL: BONE
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+    TARGET:
+      - ''
+      - ' &6►  &6%PLAYER% &7has used &6%ABILITY%'
+      - ' &6►  &7You can no longer build.'
+      - ''
+COOKIE:
+  ICON:
+    DISPLAYNAME: '&6&lCookie'
+    DESCRIPTION:
+      - '&7Default desc.'
+    MATERIAL: COOKIE
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+ROCKET:
+  ICON:
+    DISPLAYNAME: '&6&lRocket'
+    DESCRIPTION:
+      - '&7Default desc.'
+    MATERIAL: FIREWORK
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+TIME_WARP:
+  ICON:
+    DISPLAYNAME: '&6&lTime Warp'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Teleport to your last thrown pearl (10 sec)'
+      - '&7&m------------------------------------------'
+    MATERIAL: FEATHER
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - '&6❤ &7You have successfully used &6%ABILITY%'
+      - '&6❤ &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+STILL_ON_COOLDOWN: '&6%ABILITY% &7still on cooldown for another &6%COOLDOWN%&7.'
+COOLDOWN_EXPIRED: '&7Your &6%ABILITY% &7cooldown has been expired.'
+RECEIVED_ABILITY: '&7You''ve received &6x%AMOUNT% %ABILITY%&7.'
+GIVE_ABILITY: '&7You''ve given &6x%AMOUNT% %ABILITY% &7to &6%PLAYER%&7.'
+SCRAMBLER:
+  ICON:
+    DISPLAYNAME: '&6&lScrambler'
+    DESCRIPTION:
+      - '&7&m------------------------------------------'
+      - '&7Hit a player to scramble their inventory.'
+      - '&7&m------------------------------------------'
+    MATERIAL: STICK
+    DATA: 0
+  COOLDOWN: 60
+  MESSAGE:
+    PLAYER:
+      - ''
+      - ' &6►  &7You have successfully used &6%ABILITY%'
+      - ' &6►  &7Now on cooldown for &6%COOLDOWN% &7seconds.'
+      - ''
+    TARGET:
+      - ''
+      - ' &6►  &6%PLAYER% &7has used &6%ABILITY%'
+      - ' &6►  &7Your inventory has been scrambled.'
+      - ''

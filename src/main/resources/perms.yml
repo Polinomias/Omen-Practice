@@ -1,0 +1,201 @@
+General
+
+/omen - hypractice.owner
+/practice - hypractice.owner
+
+Abilities
+
+/ability - hypractice.command.ability
+
+Chat
+
+/clearchat - hypractice.staff.clearchat
+/cc - hypractice.staff.clearchat
+/mutechat - hypractice.staff.mutechat
+/slowchat - hypractice.staff.slowchat
+
+Donator
+
+/fly - hypractice.fly
+/rename - hypractice.command.rename
+/stream - hypractice.stream
+
+Player Commands
+
+/reset - hypractice.command.reset
+/spawn - hypractice.command.spawn
+/viewmatch - hypractice.viewmatch
+/matches - hypractice.viewmatch
+
+Staff Commands
+
+/setslots - hypractice.command.setslots
+/setspawn - hypractice.command.setspawn
+/clearinv - hypractice.command.clearinv
+/clear - hypractice.command.clearinv
+/ci - hypractice.command.clearinv
+/createvoidworld - hypractice.command.createworld
+/day - hypractice.command.day
+/follow - hypractice.follow
+/gamemode - hypractice.command.gamemode
+/gm - hypractice.command.gamemode
+/heal - hypractice.command.heal
+/location - hypractice.command.loc
+/loc - hypractice.command.loc
+/more - v.command.more
+/night - hypractice.command.night
+/retard - hypractice.command.nigga
+/sudoall - hypractice.command.sudoall
+/sudo - hypractice.command.sudo
+/sunset - hypractice.command.sunset
+/tpworld - hypractice.command.tpworld
+/world - hypractice.command.tpworld
+/changeworld - hypractice.command.tpworld
+/troll - hypractice.troll
+
+Arena Management
+
+/arena - hypractice.arena.admin
+/arena.addkit - hypractice.arena.admin
+/arena.create - hypractice.arena.admin
+/arena.delete - hypractice.arena.admin
+/arena.generate - hypractice.arena.admin
+/arena.genhelper - hypractice.arena.admin
+/arena.manage - hypractice.arena.admin
+/arena.removekit - hypractice.arena.admin
+/arena.rename - hypractice.arena.admin
+/arena.save - hypractice.arena.admin
+/arenas - hypractice.arena.admin
+/arena.wand - hypractice.arena.admin
+/arena.selection - hypractice.arena.admin
+/arena.setauthor - hypractice.arena.admin
+/arena.seticon - hypractice.arena.admin
+/arena.setspawn - hypractice.arena.admin
+/arena.setvoid - hypractice.arena.admin
+/arena.status - hypractice.arena.admin
+/arena.teleport - hypractice.arena.admin
+
+Bridge Management
+
+/bridge - hypractice.arena.admin
+/bridge.setbase - hypractice.arena.admin
+/bridge.setmaximumhigh - hypractice.arena.admin
+/bridge.setmiddle - hypractice.arena.admin
+/bridge.setminimumhigh - hypractice.arena.admin
+/bridge.setspawnercages - hypractice.arena.admin
+/bridge.setvoid - hypractice.arena.admin
+
+Events
+
+/events - hypractice.event.host
+/host - hypractice.event.host
+/event.addmap - hypractice.event.admin
+/event.admin - hypractice.event.admin
+/event.removemap - hypractice.event.admin
+/event.setlobby - hypractice.event.admin
+/event.cancel - hypractice.event.admin
+/event.clearcooldown - hypractice.event.admin
+/clearcd - hypractice.event.admin
+/event.forcestart - hypractice.event.admin
+/event.map - hypractice.event.admin
+/event.map.create - hypractice.event.admin
+/event.map.delete - hypractice.event.admin
+/event.maps - hypractice.event.admin
+/event.map.setspawn - hypractice.event.admin
+/addspawn - hypractice.event.admin
+/event.map.status - hypractice.event.admin
+
+Kits
+
+/kit - hypractice.kit.admin
+/kit.category - hypractice.kit.admin
+/kit.create - hypractice.kit.admin
+/kit.delete - hypractice.kit.admin
+/kit.setrule - hypractice.kit.admin
+/kit.getloadout - hypractice.kit.admin
+/getinv - hypractice.kit.admin
+/getinventory - hypractice.kit.admin
+/kit.rules - hypractice.kit.admin
+/kits - hypractice.kit.admin
+/kit.setdisplayname - hypractice.kit.admin
+/kit.seticon - hypractice.kit.admin
+/kit.setloadout - hypractice.kit.admin
+/setinv - hypractice.kit.admin
+/setinventory - hypractice.kit.admin
+/kit.setslot - hypractice.kit.admin
+/kit.status - hypractice.kit.admin
+/kit.toggle - hypractice.kit.admin
+
+Matches and Tournaments
+
+/cancelallmatches - hypractice.command.cancelallmatches
+/cancelmatch - hypractice.command.cancelmatch
+/tournament - tournament.admin
+/tournament.forcestart - tournament.admin
+/tournament.start - tournament.admin
+/tournament.stop - tournament.admin
+
+Clans and Parties
+
+/clan.disband - hypractice.clan.disband (when disbanding another player's clan)
+/clan.remove - hypractice.clan.disband (when disbanding another player's clan)
+/clan.delete - hypractice.clan.disband (when disbanding another player's clan)
+/clan.setpoints - hypractice.command.clan.setpoints
+/party.announce - hypractice.party.announce
+/p.announce - hypractice.party.announce
+
+Staff Mode
+
+/staffmode - hypractice.staffmode
+/staff - hypractice.staffmode
+/mod - hypractice.staffmode
+/h - hypractice.staffmode
+
+Coins
+
+/coinsmanager - hypractice.command.coinsmanager
+/coinsm - hypractice.command.coinsmanager
+/cmanager - hypractice.command.coinsmanager
+/cm - hypractice.command.coinsmanager
+/coinsmanager.give - hypractice.command.coinsmanager.give
+/coinsm.give - hypractice.command.coinsmanager.give
+/cmanager.give - hypractice.command.coinsmanager.give
+/cm.give - hypractice.command.coinsmanager.give
+/coinsmanager.set - hypractice.command.coinsmanager.set
+/coinsm.set - hypractice.command.coinsmanager.set
+/cmanager.set - hypractice.command.coinsmanager.set
+/cm.set - hypractice.command.coinsmanager.set
+/coinsmanager.take - hypractice.command.coinsmanager.take
+/coinsm.take - hypractice.command.coinsmanager.take
+/cmanager.take - hypractice.command.coinsmanager.take
+/cm.take - hypractice.command.coinsmanager.take
+
+Leaderboard
+
+/resetelo - hypractice.resetelo
+/setelo - hypractice.setelo
+
+Other Permissions
+
+Staff bypass for muted/delayed chat and clearing chat - hypractice.staff
+Use colour codes in chat - hypractice.chat.color
+Host Brackets events - hypractice.event.host.brackets
+Host Gulag events - hypractice.event.host.gulag
+Host Spleef events - hypractice.event.host.spleef
+Host Sumo events - hypractice.event.host.sumo
+Host TNTRun events - hypractice.event.host.tntrun
+Host TNTTag events - hypractice.event.host.tnttag
+Use duel map selection - hypractice.duel.map
+Disband clans not owned by the player - hypractice.clan.disband
+Party member limit bonus - hypractice.party.vip
+Bypass private-message toggle - hypractice.tpmbypass
+Change matchmaking settings - hypractice.matchmaking_settings
+Cosmetic death effects (all) - cosmetics.killeffect.*
+Cosmetic death effect (per effect) - cosmetics.killeffect.<effect>
+Event host slot permission (configured in features/events.yml) - hypractice.ranks.gold
+
+Cosmetic permission note
+
+The permission checked by Omen uses the singular node cosmetics.killeffect.<effect>.
+The default purchase command in config.yml grants cosmetics.killeffects.{effect} (plural),
+so that command does not grant the permission node Omen checks unless the configuration is corrected.

@@ -1,0 +1,266 @@
+TABLIST:
+  LEFT:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: ''
+      head: ''
+    '3':
+      text: ''
+      head: ''
+    '4':
+      text: ''
+      head: ''
+    '5':
+      text: '&6&lYour Team'
+      head: ''
+    '6':
+      text: '{team-player-1}'
+      head: ''
+    '7':
+      text: '{team-player-2}'
+      head: ''
+    '8':
+      text: '{team-player-3}'
+      head: ''
+    '9':
+      text: '{team-player-4}'
+      head: ''
+    '10':
+      text: '{team-player-5}'
+      head: ''
+    '11':
+      text: '{team-player-6}'
+      head: ''
+    '12':
+      text: '{team-player-7}'
+      head: ''
+    '13':
+      text: '{team-player-8}'
+      head: ''
+    '14':
+      text: '{team-player-9}'
+      head: ''
+    '15':
+      text: '{team-player-10}'
+      head: ''
+    '16':
+      text: ''
+      head: ''
+    '17':
+      text: ''
+      head: ''
+    '18':
+      text: ''
+      head: ''
+    '19':
+      text: ''
+      head: ''
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+  CENTER:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: '&6&lSeason 1'
+      head: '&7{online}/{slots}'
+    '3':
+      text: ''
+      head: ''
+    '4':
+      text: ''
+      head: ''
+    '5':
+      text: ''
+      head: ''
+    '6':
+      text: ''
+      head: ''
+    '7':
+      text: '&6&lMatch Info'
+      head: ''
+    '8':
+      text: '&7Duration: &f{duration}'
+      head: ''
+    '9':
+      text: '&7Kit: &f{kit}'
+      head: ''
+    '10':
+      text: '&7Arena Name: &f{arena-name}'
+      head: ''
+    '11':
+      text: '&7Arena Author: &f{arena-author}'
+      head: ''
+    '12':
+      text: ''
+      head: ''
+    '13':
+      text: ''
+      head: ''
+    '14':
+      text: ''
+      head: ''
+    '15':
+      text: ''
+      head: ''
+    '16':
+      text: ''
+      head: ''
+    '17':
+      text: ''
+      head: ''
+    '18':
+      text: ''
+      head: ''
+    '19':
+      text: ''
+      head: ''
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+  RIGHT:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: ''
+      head: ''
+    '3':
+      text: ''
+      head: ''
+    '4':
+      text: ''
+      head: ''
+    '5':
+      text: '&6&lOpponent Team'
+      head: ''
+    '6':
+      text: '{opponent-player-1}'
+      head: ''
+    '7':
+      text: '{opponent-player-2}'
+      head: ''
+    '8':
+      text: '{opponent-player-3}'
+      head: ''
+    '9':
+      text: '{opponent-player-4}'
+      head: ''
+    '10':
+      text: '{opponent-player-5}'
+      head: ''
+    '11':
+      text: '{opponent-player-6}'
+      head: ''
+    '12':
+      text: '{opponent-player-7}'
+      head: ''
+    '13':
+      text: '{opponent-player-8}'
+      head: ''
+    '14':
+      text: '{opponent-player-9}'
+      head: ''
+    '15':
+      text: '{opponent-player-10}'
+      head: ''
+    '16':
+      text: ''
+      head: ''
+    '17':
+      text: ''
+      head: ''
+    '18':
+      text: ''
+      head: ''
+    '19':
+      text: ''
+      head: ''
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+  EXTERNAL-RIGHT:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: ''
+      head: ''
+    '3':
+      text: ''
+      head: ''
+    '4':
+      text: ''
+      head: ''
+    '5':
+      text: ''
+      head: ''
+    '6':
+      text: ''
+      head: ''
+    '7':
+      text: ''
+      head: ''
+    '8':
+      text: ''
+      head: ''
+    '9':
+      text: '&6&lYour Information'
+      head: '{player}'
+    '10':
+      text: ' &6Name&7: &f{name}'
+      head: ''
+    '11':
+      text: ' &6Rank&7: &f{rank-suffix}'
+      head: ''
+    '12':
+      text: ' &6Ping&7: &f{ping}'
+      head: ''
+    '13':
+      text: ''
+      head: ''
+    '14':
+      text: ''
+      head: ''
+    '15':
+      text: ''
+      head: ''
+    '16':
+      text: ''
+      head: ''
+    '17':
+      text: ''
+      head: ''
+    '18':
+      text: ''
+      head: ''
+    '19':
+      text: ''
+      head: ''
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+# -------------------------------------------------------------- #
+#  SIMPLE tablist (toggle en /settings)                           #
+#  Header + jugadores online ordenados por rango (top 20) + footer#
+#  Variables: %player% %online% %max_online% %rank% %prefix%      #
+#  %coins% %ping% %fecha% %server% <store> <discord> <teamspeak>  #
+#  <twitter> <website> + PlaceholderAPI (%custom%)                #
+# -------------------------------------------------------------- #
+SIMPLE:
+  HEADER:
+    - ''
+    - '&6&lOmen Network'
+    - '&7%server%'
+    - ''
+    - '&7Players&f: &6%online%&7/&f%max_online%'
+  FOOTER:
+    - ''
+    - '&7Your rank&f: &6%rank%'
+    - '&7Ping&f: &6%ping% &7ms'
+    - ''
+    - '&7Store&f: &6<store>'
+    - '&7Discord&f: &6<discord>'

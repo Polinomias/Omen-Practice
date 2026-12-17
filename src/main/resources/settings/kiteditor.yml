@@ -1,0 +1,23 @@
+KITEDITOR:
+  SELECT-KIT:
+    TITLE: '&6&lSelect a kit'
+    NAMECOLOR: '&6&l'
+    LORE:
+    - '&7&m----------------------'
+    - '&7Click to edit kit'
+    - '&7&m----------------------'
+  MANAGE:
+    TITLE: '&7Viewing &6{kit} &7kits'
+    NAMECOLOR: '&6'
+  DeleteKitButton:
+    NAME: '&6Delete'
+  CreateKitButton:
+    NAME: '&6Create Kit'
+  RenameKitButton:
+    NAME: '&6Rename'
+    LORE: '&6Click to rename this kit.'
+  LoadKitButton:
+    NAME: '&6Load/Edit'
+    LORE: '&6Click to edit this kit.'
+  KitDisplayButton:
+    NAME: '&6{kit}'

@@ -1,0 +1,127 @@
+TABLIST:
+  LEFT:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: '&6&lYour Party'
+      head: ''
+    '3':
+      text: '&eLeader&7: &f{party-leader}'
+      head: ''
+    '4':
+      text: '&eMembers&7: &f{party-members}&7/&f{party-limit}'
+      head: ''
+    '5':
+      text: '&ePrivacy&7: &f{party-privacy}'
+      head: ''
+    '8':
+      text: '&eIn Queue&7: &f{inqueue}'
+      head: '{aqua}'
+    '9':
+      text: '&eIn Fight&7: &f{infight}'
+      head: '{aqua}'
+    '18':
+      text: '&6Store'
+      head: '{discord}'
+    '19':
+      text: '&7{store}'
+      head: '{light_purple}'
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+  CENTER:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: '&6&lOmen Network'
+      head: ''
+    '3':
+      text: '&7{online}&8/&7{slots}'
+      head: ''
+    '4':
+      text: '&eGlobal Elo&7: &f{globalelo}'
+      head: ''
+    '18':
+      text: '&6Twitter'
+      head: '{twitter}'
+    '19':
+      text: '&7@Omen'
+      head: '{light_purple}'
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+  RIGHT:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '2':
+      text: '&6&lRanked Elo'
+      head: ''
+    '3':
+      text: '&eNoDebuff&7: &f{nodebuff_elo}'
+      head: ''
+    '4':
+      text: '&eBoxing&7: &f{boxing_elo}'
+      head: ''
+    '18':
+      text: '&6Discord'
+      head: '{brayding}'
+    '19':
+      text: '&7{discord}'
+      head: '{light_purple}'
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+  EXTERNAL-RIGHT:
+    '1':
+      text: '{bars}'
+      head: '{gray}'
+    '9':
+      text: '&6&lYour Information'
+      head: '{player}'
+    '10':
+      text: ' &7➥ &eName&7: &f{name}'
+      head: ''
+    '11':
+      text: ' &7➥ &eRank&7: &f{rank-suffix}'
+      head: ''
+    '12':
+      text: ' &7➥ &ePing&7: &f{ping}'
+      head: ''
+    '18':
+      text: '&6Website'
+      head: '{ziue}'
+    '19':
+      text: '&7{website}'
+      head: '{light_purple}'
+    '20':
+      text: '{bars}'
+      head: '{gray}'
+# -------------------------------------------------------------- #
+#  SIMPLE tablist (toggle en /settings)                           #
+#  Header + jugadores online ordenados por rango (top 20) + footer#
+#  Variables: %player% %online% %max_online% %rank% %prefix%      #
+#  %coins% %ping% %fecha% %server% <store> <discord> <teamspeak>  #
+#  <twitter> <website> + PlaceholderAPI (%custom%)                #
+# -------------------------------------------------------------- #
+SIMPLE:
+  HEADER:
+    - ''
+    - '&6&lOmen Network'
+    - '&7Party Lobby'
+    - ''
+    - '&7Players&f: &6%online%&7/&f%max_online%'
+  FOOTER:
+    - ''
+    - '&6&lYour Statistics'
+    - '{stats-type}'
+    - '&7Wins: &f%hypractice_wins%'
+    - '&7Losses: &f%hypractice_losses%'
+    - '&7W/L Ratio: &f%hypractice_wlratio%'
+    - '&7Current Winstreak: &f%hypractice_currentws%'
+    - '&7Highest Winstreak: &f%hypractice_highestws%'
+    - ''
+    - '&7Store&f: &6<store>'
+    - '&7Discord&f: &6<discord>'
